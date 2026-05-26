@@ -1,0 +1,23 @@
+CONCEPTUAL ANALYSIS - P2M3
+Name: Gugun Gunawan
+
+1. PROBLEM STATEMENT:
+   Pasar smartphone global saat ini sangat dinamis dengan banyaknya variasi spesifikasi 
+   dan rentang harga. Tanpa analisis data, sulit bagi produsen atau pengamat pasar 
+   untuk memahami korelasi antara fitur hardware dengan strategi penetapan harga 
+   yang diterapkan oleh berbagai brand.
+
+2. ANALYTICAL FRAMEWORK:
+   - Data Pipeline: Melakukan pembersihan dataset mentah (raw data) menjadi data 
+     bersih untuk dianalisis (CSV).
+   - Database Integration: Menggunakan DDL (Data Definition Language) untuk 
+     membuat struktur penyimpanan data yang efisien di SQL.
+   - Visualization: Mengolah data ke dalam dashboard Kibana untuk mendapatkan 
+     insight melalui berbagai tipe grafik (Bar, Pie, Treemap, Area).
+
+3. GOALS:
+   - Menghitung total volume model smartphone untuk melihat dominasi pasar.
+   - Menganalisis korelasi teknis hardware (kapasitas baterai dan resolusi kamera) 
+     terhadap harga jual.
+   - Melakukan segmentasi pasar berdasarkan rata-rata harga untuk memetakan posisi 
+     brand (Premium vs Ekonomis).

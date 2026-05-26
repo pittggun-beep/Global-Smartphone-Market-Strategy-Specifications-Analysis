@@ -1,0 +1,21 @@
+-- DDL untuk Tabel Smartphone Dataset
+-- Proyek P2M3 - Gugun Gunawan
+
+CREATE TABLE smartphone_data (
+    id SERIAL PRIMARY KEY,
+    company_name VARCHAR(100) NOT NULL,
+    model_name VARCHAR(150),
+    launched_price_usa FLOAT,
+    launched_price_china FLOAT,
+    launched_price_dubai FLOAT,
+    battery_capacity INT,
+    front_camera INT,
+    back_camera INT
+);
+
+-- Penjelasan Singkat Kolom:
+-- id: Identitas unik untuk setiap model smartphone.
+-- company_name: Nama merek produsen.
+-- launched_price_*: Harga peluncuran dalam berbagai mata uang (dalam float untuk presisi angka).
+-- battery_capacity: Kapasitas baterai dalam satuan mAh (integer).
+-- camera: Resolusi kamera (integer).
